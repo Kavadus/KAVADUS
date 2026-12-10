@@ -9,24 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="styles.css" />
 
-  <style>
-    /* Sección original para la campaña de verano KAVADUS: no requiere librerías */
-    .kavadus-summer{background:linear-gradient(125deg,#e7f7ff 0%,#fff7e4 70%,#ffeff8 100%)}
-    .kavadus-summer .summer-grid{display:grid;grid-template-columns:minmax(240px,.9fr) minmax(320px,1.1fr);align-items:center;gap:52px}
-    .kavadus-summer .summer-poster{background:#fff;padding:12px;border-radius:28px;box-shadow:0 17px 45px #20527327;margin:0}
-    .kavadus-summer .summer-poster img{width:100%;height:auto;display:block;border-radius:20px}
-    .kavadus-summer .summer-poster figcaption{font-size:12px;color:#62778a;margin:12px 8px 4px;text-align:center}
-    .kavadus-summer .summer-copy h2{margin:13px 0 14px;font-size:clamp(32px,4vw,53px)}
-    .kavadus-summer .summer-copy h2 em{color:#f16a9c}
-    .kavadus-summer .summer-intro{font-size:18px;line-height:1.65;color:#43566b;margin-bottom:20px}
-    .kavadus-summer .summer-list{display:grid;gap:12px;list-style:none;padding:0;margin:0 0 25px}
-    .kavadus-summer .summer-list li{font-size:16px;line-height:1.55;color:#233d57;background:#fffafaeb;padding:10px 15px;border-radius:13px;box-shadow:0 4px 12px #49647b10}
-    .kavadus-summer .summer-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:14px}
-    .kavadus-summer .summer-address{color:#43566b;font-size:14px;line-height:1.7}
-    .kavadus-summer .summer-links .btn{white-space:normal}
-    .kavadus-summer .summer-secondary{font-weight:800;color:#1781aa;text-decoration:underline;text-underline-offset:3px}
-    @media(max-width:780px){.kavadus-summer .summer-grid{grid-template-columns:1fr;gap:27px}.kavadus-summer .summer-poster{max-width:540px;margin:0 auto}}
-  </style>
+  <link rel="stylesheet" href="noticias.css" />
 </head>
 <body>
   <a class="skip-link" href="#principal">Saltar al contenido</a>
@@ -38,7 +21,7 @@
       </a>
       <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
       <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
-        <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#actividades">Actividades</a><a href="#verano">Verano 2027</a><a href="#galeria">Galería</a>
+        <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#actividades">Actividades</a><a href="#novedades">Noticias y actividades</a><a href="#galeria">Galería</a>
         <a class="nav-cta" href="https://wa.me/51901000214?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20Cuna%20Guarder%C3%ADa%20Kavadus" target="_blank" rel="noopener noreferrer">Escríbenos ↗</a>
       </nav>
     </div>
@@ -69,31 +52,19 @@
     </div></div></section>
     <section class="workshops section" id="actividades"><div class="wrap workshops-grid"><div><span class="kicker">APRENDEMOS JUGANDO</span><h2>Talleres llenos de <em>color y alegría</em></h2><p>Conoce algunas de las actividades que compartimos en Kavadus.</p><div class="pills"><span>👩‍🍳 Mini chef</span><span>🎨 Pintura</span><span>🖐️ Manitos creativas</span><span>🎵 Baile</span><span>📖 Cuenta cuentos</span><span>🤸 Mini gym</span></div><a class="btn btn-primary" href="https://wa.me/51901000214?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20talleres%20de%20Kavadus" target="_blank" rel="noopener noreferrer">Consultar talleres ↗</a></div><div class="workshop-images"><img src="6.jpg" alt="Fotografías de actividades creativas y talleres" loading="lazy" /><img src="7.jpg" alt="Collage de actividad Mini Chef" loading="lazy" /></div></div></section>
 
-    <!-- NUEVA SECCIÓN KAVADUS: talleres de verano -->
-    <section class="section kavadus-summer" id="verano" aria-labelledby="verano-title">
-      <div class="wrap summer-grid">
-        <figure class="summer-poster">
-          <img src="talleres-verano-2027.jpg" alt="Afiche de Talleres de Verano de Cuna Guardería Kavadus, actividades para niños y contacto 901000214" loading="lazy" decoding="async" />
-          <figcaption>Imagen informativa proporcionada por Cuna Guardería Kavadus.</figcaption>
-        </figure>
-        <div class="summer-copy">
-          <span class="kicker">🌼 ¡JUGAMOS, CREAMOS Y APRENDEMOS! 🌈</span>
-          <h2 id="verano-title">Talleres de <em>verano</em> Kavadus</h2>
-          <p class="summer-intro">🤗 🌼 🌈 🐥 🐝 🐛 🐟 ¡Una temporada de diversión y aprendizaje para los más pequeños!</p>
-          <ul class="summer-list">
-            <li>✅ Para niños de <strong>1 a 6 años</strong> 👶🏻 👧🏻 🧒🏻</li>
-            <li>✅ Servicio de guardería y servicio de almuerzo.</li>
-            <li>✅ Actividades como mini chef, pintura, baile, mini gym, estimulación temprana, lenguaje, manitos creativas y cuenta cuentos.</li>
-            <li>✅ Medidas y cuidados de bioseguridad correspondientes.</li>
-            <li>✅ 📣 <strong>Cupos limitados.</strong></li>
-            <li>📅 <strong>Inicio:</strong> 4 de enero de 2027.</li>
-          </ul>
-          <div class="summer-links">
-            <a class="btn btn-primary" href="https://wa.me/51901000214?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20talleres%20de%20verano%20Kavadus" target="_blank" rel="noopener noreferrer">📱 Consultar al 901000214 ↗</a>
-            <a class="summer-secondary" href="https://www.facebook.com/kavadus/" target="_blank" rel="noopener noreferrer">Facebook Kavadus ↗</a>
-          </div>
-          <p class="summer-address">🏠 Urbanización Villa María del Triunfo, Cercado de Tacna, Perú.</p>
+    <!-- Sistema de publicaciones: agregar noticias en noticias.json, sin editar index.html -->
+    <section class="section kavadus-news" id="novedades" aria-labelledby="novedades-titulo">
+      <span id="verano" class="news-anchor" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="section-heading news-heading">
+          <span class="kicker">📣 NOVEDADES DE KAVADUS 🌈</span>
+          <h2 id="novedades-titulo">Noticias y <em>actividades</em></h2>
+          <p>Descubre nuestros próximos talleres, actividades especiales y anuncios para las familias.</p>
         </div>
+        <div id="noticias-lista" class="news-list" aria-live="polite" aria-busy="true">
+          <p class="news-placeholder">Cargando las noticias de Kavadus…</p>
+        </div>
+        <noscript><p class="news-nojs">Para ver todas las novedades, activa JavaScript en tu navegador. También puedes consultarnos por <a href="https://wa.me/51901000214" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p></noscript>
       </div>
     </section>
     <section class="gallery section" id="galeria"><div class="wrap"><div class="section-heading"><span class="kicker">MOMENTOS ESPECIALES</span><h2>Así se vive <em>Kavadus</em></h2><p>Conoce nuestro ambiente y algunas actividades compartidas.</p></div><div class="gallery-grid"><figure><img src="45.jpg" alt="Zona de juegos del local" loading="lazy" /><figcaption>Nuestro espacio de juegos</figcaption></figure><figure><img src="6.jpg" alt="Collage de trabajos realizados en talleres" loading="lazy" /><figcaption>Manitos creativas</figcaption></figure><figure><img src="7.jpg" alt="Collage Mini Chef" loading="lazy" /><figcaption>Mini Chef</figcaption></figure><figure><img src="3.jpg" alt="Afiche con fotografías de actividades y talleres" loading="lazy" /><figcaption>Actividades divertidas</figcaption></figure></div></div></section>
@@ -102,5 +73,6 @@
   <footer class="footer"><div class="wrap footer-grid"><div><strong>Cuna Guardería KAVADUS 🌈</strong><p>Los más pequeñitos de la casa son muy importantes para nosotros.</p></div><div><a href="#inicio">Volver al inicio ↑</a><p>© <span id="year"></span> KAVADUS</p></div></div></footer>
   <a class="floating-wa" href="https://wa.me/51901000214?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20Cuna%20Guarder%C3%ADa%20Kavadus" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Kavadus por WhatsApp">✆ <span>WhatsApp</span></a>
   <script src="script.js" defer></script>
+  <script src="noticias.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "verano-2027",
+    "titulo": "Talleres de Verano 2027",
+    "fecha": "Inicio: 4 de enero de 2027",
+    "descripcion": "¡Jugamos, creamos y aprendemos! Una temporada de diversión y aprendizaje para los más pequeños de la familia. 🤗🌼🌈",
+    "imagen": "talleres-verano-2027.jpg",
+    "detalles": [
+      "Para niños de 1 a 6 años.",
+      "Mini chef, estimulación temprana y del lenguaje, baile, pintura, mini gym, manitos creativas y cuenta cuentos.",
+      "Servicio de guardería y almuerzo.",
+      "Cupos limitados. Medidas y cuidados de bioseguridad correspondientes.",
+      "Ubicación: urbanización Villa María del Triunfo, Cercado de Tacna."
+    ],
+    "boton": "Consultar cupos por WhatsApp",
+    "enlace": "https://wa.me/51901000214?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20Talleres%20de%20Verano%202027%20de%20Kavadus",
+    "publicado": true,
+    "destacado": true
+  }
+]
